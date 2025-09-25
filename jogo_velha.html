@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da velha </title>
+    <link rel="stylesheet" href="jogo_velha.css">
+</head>
+
+<body>
+    <main>
+
+        <div class="tela-inicio">
+            <div class="lado-esquerdo">
+                <div class="imgs-inicio">
+                    <img src="X_verde.png" alt="X" class="x-img">
+                    <img src="cri.png" alt="O" class="cir-img">
+                </div>
+            </div>
+
+            <div class="lado-direito">
+                <div class="login-container">
+                    <h1 class="login-saudacao">Bem vindo!</h1>
+                    <p class="login-convite">Vamos jogar?</p>
+                    <form action="jogo.html" method="get">
+                        <input type="text" name="jogador1" placeholder="Jogador 1" required>
+                        <input type="text" name="jogador2" placeholder="Jogador 2" required>
+                        <button class="botao-iniciar">Iniciar Jogo</button>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+
+    </main>
+
+    <footer>
+
+    </footer>
+
+    <script src="jogo_velha.js"></script>
+</body>
+
+</html>

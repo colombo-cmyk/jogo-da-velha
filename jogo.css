@@ -1,0 +1,134 @@
+:root {
+  --cor-fundo: #4c6fbf;
+  --cor-x: #2e6417;
+  --cor-bolinha: #cc0000;
+  --cor-texto: #fff5f5;
+  --cor-linhas: #9fb5e2;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--cor-texto);
+}
+
+.tela-inicio {
+  display: flex;        
+  height: 100vh;
+}
+
+.lado_esq {
+  flex: 2;
+  background: var(--cor-fundo);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lado_dir {
+  flex: 1;
+  background: var(--cor-texto);
+  display: flex;
+  flex-direction: column; 
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 40px;
+  color: var(--cor-fundo);
+}
+
+
+
+.Placar {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: end;
+}
+
+
+.nome-j1,
+.nome-j2,
+.velha-empate {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+
+.nome-j1::before{
+  content: "✕";
+  color: var(--cor-x);
+  margin-left: 8px;
+  font-size: 20px;
+   gap: 1cm;
+}
+
+.nome-j2::before{
+  content: "◯";
+  color: var(--cor-bolinha);
+  margin-left: 8px;
+  font-size: 20px;
+  gap: 1cm;
+}
+
+
+.pontos {
+  font-size: 32px;
+  font-weight: bold;
+  color: var(--cor-fundo);
+}
+
+
+.mapa {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+}
+
+.celula {
+  background-color: transparent;
+  border: 4px solid var(--cor-linhas);
+  border-radius: 4px;
+  display: flex;              
+  justify-content: center;    
+  align-items: center;         
+
+  font-size: 48px;           
+  font-weight: bold;           
+  color: white;               
+  cursor: pointer;             
+
+
+}
+
+
+.celula:nth-child(-n+3) { border-top: none; }
+.celula:nth-child(3n+1) { border-left: none; }
+.celula:nth-child(3n)   { border-right: none; }
+.celula:nth-last-child(-n+3) { border-bottom: none; }
+
+#resetBtn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#resetBtn:hover {
+  background-color: #36559e;
+}
+
